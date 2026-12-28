@@ -17,8 +17,6 @@
 <p align="center"> This is a toxic comment classifier web application that uses a trained Logistic Regression model to predict the toxicity levels of a given text input.
 </p>
 
-<h3> Link to the web app: 👉🏻 <a href="http://ec2-18-117-78-151.us-east-2.compute.amazonaws.com:8080/">Toxic Comment Classifier</a></h3>
-
 <em>Disclaimer: the dataset for this project contains text that may be considered profane, vulgar, or offensive.</em>
 
 ## 📝 Table of Contents
@@ -132,9 +130,7 @@ Goto "localhost:5000" and after entering the comment click on classify to predic
 
 ## 🚀 Deployment <a name = "deployment"></a>
 
-The model has been deployed on an EC2 instance on AWS. The IP has been made publicly accesible. Below is the link to the AWS webapp project portal:
-
-Link: http://ec2-18-117-78-151.us-east-2.compute.amazonaws.com:8080/
+The model was deployed on an EC2 instance on AWS. The live demo is now offline, but you can run it locally with the steps above.
 
 ## 🌟 Support <a name="support">
 
